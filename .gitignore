@@ -1,0 +1,15 @@
+build/
+sdkconfig.old
+dependencies.lock
+managed_components/
+.cache/
+*.pyc
+__pycache__/
+.settings/
+.project
+.cproject
+.clang-format
+.clangd
+
+# SOES source (clone separately)
+components/soes/soes_src/
